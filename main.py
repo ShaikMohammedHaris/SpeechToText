@@ -177,7 +177,7 @@ def transcribe():
 
         logs.extend(hybrid_logs)
 
-        # Evaluation
+        # 📊 Evaluation
         logs.append("\nStep 4: Evaluation")
         error = calculate_wer(improved_text, raw_text)
         logs.append(f"\nWord Error Rate: {error}")
@@ -189,6 +189,6 @@ def transcribe():
         return jsonify({"error": str(e)}), 500
 
 
-# RUN SERVER (no auto-close)
+# ✅ RUN SERVER (no auto-close)
 if __name__ == "__main__":
     app.run(port=5000, debug=True, use_reloader=False)
